@@ -1,0 +1,23 @@
+﻿[
+  {
+    "id": 101,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 999.99,
+    "inStock": true
+  },
+  {
+    "id": 102,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 129.50,
+    "inStock": true
+  },
+  {
+    "id": 103,
+    "name": "Desk Lamp",
+    "category": "Home Office",
+    "price": 39.99,
+    "inStock": false
+  }
+]
